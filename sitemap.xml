@@ -1,6 +1,66 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mahsaasghari.github.io/</loc>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/mahsa-asghari-optical-researcher.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/mahsa-asghari-iop-outstanding-reviewer-2024.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/paint-drying-motion-history.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/paint-drying-laser-speckle-setup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/differential-dynamic-matrix-paint-drying.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/paint-drying-spatial-frequency-relaxation.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/battery-secondary-speckle-optical-setup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/battery-speckle-analysis-workflow.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/battery-speckle-fourier-response.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/battery-full-empty-response.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/battery-discharge-response.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/battery-discharge-complementary-response.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/powder-dehumidification-speckle-setup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/powder-dehumidification-time-history.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/powder-surface-profilometry.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/electric-current-laser-speckle-setup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/electric-current-co-occurrence-matrices.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/electric-current-motion-history.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/electric-current-speckle-inertia-materials.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahsaasghari.github.io/assets/academic-seo/electric-current-speckle-inertia-wire-diameters.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>
